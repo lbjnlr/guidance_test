@@ -1,0 +1,771 @@
+2025-04-11T07:07:19.431Z info: Get message: hello world!
+2025-04-11T07:07:55.011Z info: Get message: good good study
+2025-04-11T07:07:58.142Z info: Get message: good good study
+2025-04-11T07:08:01.239Z info: Get message: good good study
+2025-04-11T07:08:04.013Z info: Get message: hello world!
+2025-04-11T07:08:06.193Z info: Get message: hello world!
+2025-04-11T07:09:48.812Z info: Get message: good good study
+2025-04-11T07:09:57.137Z info: Get message: hello world!
+2025-04-11T07:11:03.780Z info: Get message: good good study
+2025-04-11T07:43:52.770Z info: Get message: hello world!
+2025-04-11T07:43:58.078Z info: Get message: hello world!
+2025-04-11T07:44:08.986Z info: Get message: good good study
+2025-04-11T07:44:12.922Z info: Get message: hello world!
+2025-04-11T07:44:24.291Z info: Get message: hello world!
+2025-04-11T07:44:31.071Z info: Get message: good good study
+2025-04-11T07:47:59.225Z info: Get message: hello world!
+2025-04-11T07:48:03.554Z info: Get message: hello world!
+2025-04-11T07:52:22.110Z info: Get message: good good study
+2025-04-11T07:55:40.457Z info: Get message: good good study
+2025-04-11T07:56:12.544Z info: Get message: hello world!
+2025-04-11T07:56:52.971Z info: Get message: hello world!
+2025-04-11T07:57:27.530Z info: Get message: hello world!
+2025-04-11T08:31:07.105Z info: Get message: good good study
+2025-04-11T08:35:44.371Z info: Get message: good good study
+2025-04-11T08:36:03.175Z info: Get message: hello world!
+2025-04-11T08:37:53.991Z info: Get message: good good study
+2025-04-11T08:39:54.138Z info: Get message: hello world!
+2025-04-11T14:23:01.170Z info: Get message: hello world!
+2025-04-11T14:23:04.925Z info: Get message: good good study
+2025-04-11T14:26:47.774Z info: Get message: good good study
+2025-04-11T15:09:14.916Z info: Get message: hello world!
+2025-04-13T14:06:43.087Z info: Get message: good good study
+2025-04-13T14:23:27.265Z info: Get message: TAKE THE CHANCE
+2025-04-13T14:23:31.174Z info: Get message: WHAT ELSE?
+2025-04-13T14:23:34.361Z info: Get message: DON'T BE SWAYED BY EMOTIONS
+2025-04-13T14:23:39.114Z info: Get message: TRUST YOUR INTUITION
+2025-04-13T14:23:42.176Z info: Get message: THE ANSWER IS ALL AROUND YOU
+2025-04-13T14:23:45.875Z info: Get message: WON'T BE DISAPPOINTED
+2025-04-13T14:23:50.168Z info: Get message: ONLY IN YOUR DREAMS
+2025-04-13T14:23:53.676Z info: Get message: MAKE A REAL EFFORT
+2025-04-13T14:23:56.787Z info: Get message: THINK ON YOUR FEET
+2025-04-14T03:28:32.309Z info: Get message: YOU WILL REGRET IT
+2025-04-14T03:28:36.383Z info: Get message: WILL BE WELL
+2025-04-14T03:28:40.870Z info: Get message: ONLY IN YOUR DREAMS
+2025-04-14T03:32:23.320Z info: Get message: YOU MUST ACT NOW
+2025-04-14T03:32:39.723Z info: Get message: A MIRACLE IS ABOUT TO HAPPEN
+2025-04-14T03:36:05.349Z info: Get message: IT WILL BRING GOOD LUCK
+2025-04-14T03:36:14.611Z info: Get message: SAVE YOUR BREATH
+2025-04-14T05:42:44.926Z info: Get message: DON'T WORRY ABOUT IT
+2025-04-14T05:42:51.598Z info: Get message: MAKE A REAL EFFORT
+2025-04-14T05:44:40.049Z info: Get message: MAKE A CHANGE
+2025-04-14T05:44:49.976Z info: Get message: DON'T DOUBT IT
+2025-04-14T05:45:56.687Z info: Get message: MAKE A REAL EFFORT
+2025-04-14T05:49:30.527Z info: Get message: IT MAKES SENSE TO YOU
+2025-04-14T05:53:13.321Z info: Get message: DON'T WASTE TIME
+2025-04-14T05:53:24.849Z info: Get message: HANDLED CAREFULLY
+2025-04-14T05:53:35.128Z info: Get message: TRUST YOUR ORIGINAL IDEA
+2025-04-14T06:02:30.289Z info: Get message: HANDLED CAREFULLY
+2025-04-14T06:03:54.132Z info: Get message: TAKE THE LONG VIEW
+2025-04-14T06:04:20.400Z info: Get message: SAVE YOUR BREATH
+2025-04-14T06:06:27.510Z info: Get message: THAT MAY BE UNEXPECTED RESULTS
+2025-04-14T06:07:38.675Z info: Get message: IT IS SOMETHING YOU WON'T FORGET
+2025-04-14T06:08:23.357Z info: Get message: WON'T BE DISAPPOINTED
+2025-04-14T06:10:18.020Z info: Get message: YOU HAVE THE FINAL SAY
+2025-04-14T06:11:51.484Z info: Get message: RECONSIDER YOUR APPROACH
+2025-04-14T06:12:14.879Z info: Get message: DON'T KNOW YET
+2025-04-14T06:12:34.827Z info: Get message: THINK ON YOUR FEET
+2025-04-14T06:13:21.237Z info: Get message: DON'T WORRY ABOUT IT
+2025-04-14T06:13:30.446Z info: Get message: BE PROACTIVE
+2025-04-14T06:14:08.558Z info: Get message: IT COULD BE EXTRAORDINARY
+2025-04-14T06:18:56.838Z info: Get message: MAKE A REAL EFFORT
+2025-04-14T06:19:54.403Z info: Get message: HAVE A REST
+2025-04-14T06:21:58.026Z info: Get message: THIS IS NOT THE TIME
+2025-04-14T06:22:08.693Z info: Get message: A MIRACLE IS ABOUT TO HAPPEN
+2025-04-14T06:22:34.370Z info: Get message: DEAL WITH IT LATER
+2025-04-14T06:22:42.962Z info: Get message: TRUST YOUR ORIGINAL IDEA
+2025-04-14T06:22:54.320Z info: Get message: YOU HAVE THE FINAL SAY
+2025-04-14T06:23:11.542Z info: Get message: BE BOLD
+2025-04-14T06:23:26.407Z info: Get message: IT WILL BRING GOOD LUCK
+2025-04-14T06:24:28.518Z info: Get message: YOUR ACTIONS WILL IMPROVE THINGS
+2025-04-14T06:35:44.643Z info: Get message: TAKE IT EASY
+2025-04-14T06:41:18.329Z info: Get message: SEEK OUT MORE OPTIONS
+2025-04-14T06:49:32.713Z info: Get message: YOU WILL PAY A PRICE
+2025-04-14T06:57:58.027Z info: Get message: BE PATIENT
+2025-04-14T06:59:05.084Z info: Get message: MAKE A CHANGE
+2025-04-14T06:59:10.395Z info: Get message: IT WILL BRING GOOD LUCK
+2025-04-14T06:59:14.445Z info: Get message: REALITY CHECK
+2025-04-14T07:00:18.518Z info: Get message: KEEP MOVING
+2025-04-14T07:00:28.679Z info: Get message: YOU WILL PAY A PRICE
+2025-04-14T07:00:38.308Z info: Get message: IT WILL BRING GOOD LUCK
+2025-04-14T07:00:43.604Z info: Get message: THIS IS NOT THE TIME
+2025-04-14T07:00:55.253Z info: Get message: KEEP MOVING
+2025-04-14T07:01:00.842Z info: Get message: BE PATIENT
+2025-04-14T07:01:07.327Z info: Get message: THINK ABOUT IT ANOTHER WAY
+2025-04-14T10:02:57.995Z info: Get message: REALITY CHECK
+2025-04-14T11:06:48.168Z info: Get message: FORGET IT
+2025-04-14T11:43:26.906Z info: Get message: YOU HAVE THE FINAL SAY
+2025-04-14T13:04:22.768Z info: Get message: YOU WILL BE DISAPPOINTED
+2025-04-14T13:11:12.986Z info: Get message: BE PROACTIVE
+2025-04-14T13:13:06.343Z info: Get message: YOU ALREADY HAVE THE ANSWER IN YOUR MIND
+2025-04-14T13:37:26.313Z info: Get message: BE PROACTIVE
+2025-04-14T13:42:35.452Z info: Get message: TRUST YOUR ORIGINAL IDEA
+2025-04-14T23:00:24.077Z info: Get message: WHY NOT
+2025-04-15T00:40:22.860Z info: Get message: REALITY CHECK
+2025-04-15T01:07:45.534Z info: Get message: TRUST YOUR ORIGINAL IDEA
+2025-04-15T14:56:00.741Z info: Get message: TRUST YOUR ORIGINAL IDEA
+2025-04-16T02:19:30.065Z info: Get message: THE ANSWER IS ALL AROUND YOU
+2025-04-16T02:22:23.969Z info: Get message: TAKE IT EASY
+2025-04-16T02:38:17.786Z info: Get message: YOU ALREADY HAVE THE ANSWER IN YOUR MIND
+2025-04-16T12:51:38.198Z info: Get message: WON'T BE DISAPPOINTED
+2025-04-16T14:15:55.623Z info: Get message: WILL BE WELL
+2025-04-17T00:59:56.069Z info: Get message: DON'T BE SWAYED BY EMOTIONS
+2025-04-18T02:40:52.101Z info: Get message: SAVE YOUR BREATH
+2025-04-18T16:47:44.530Z info: Get message: FORGET IT
+2025-04-18T18:14:56.484Z info: Get message: DON'T BE SWAYED BY EMOTIONS
+2025-04-19T01:19:47.685Z info: Get message: REALITY CHECK
+2025-04-19T01:19:58.331Z info: Get message: YOU ALREADY HAVE THE ANSWER IN YOUR MIND
+2025-04-22T03:24:40.934Z info: Get message: IT IS NOT SIGNIFICANT
+2025-04-22T16:30:34.088Z info: Get message: THIS IS NOT THE TIME
+2025-04-23T23:22:59.548Z info: Get message: YOU WILL REGRET IT
+2025-04-27T01:34:20.080Z info: Get message: TRUST YOUR ORIGINAL IDEA
+2025-04-27T02:16:12.890Z info: Get message: DON'T WORRY ABOUT IT
+2025-04-28T06:14:24.903Z info: Get message: THINK ON YOUR FEET
+2025-04-28T06:14:50.989Z info: Get message: WHY NOT
+2025-04-28T06:15:17.612Z info: Get message: NOW YOU CAN
+2025-04-28T07:13:02.954Z info: Get message: TAKE IT EASY
+2025-04-28T12:28:03.496Z info: Get message: WHY NOT
+2025-04-28T12:33:41.178Z info: Get message: REALITY CHECK
+2025-04-28T12:33:46.721Z info: Get message: TAKE IT EASY
+2025-04-28T12:33:49.167Z info: Get message: FORGET IT
+2025-04-28T12:33:51.387Z info: Get message: BE PROACTIVE
+2025-04-28T12:33:53.495Z info: Get message: BE PATIENT
+2025-04-28T12:33:55.685Z info: Get message: KEEP MOVING
+2025-04-28T12:33:57.651Z info: Get message: HAVE A REST
+2025-04-28T12:33:59.745Z info: Get message: HAVE A REST
+2025-04-28T12:34:01.948Z info: Get message: MAKE A REAL EFFORT
+2025-04-28T12:34:04.636Z info: Get message: BE BOLD
+2025-04-28T12:34:06.839Z info: Get message: WHY NOT
+2025-04-28T12:34:09.011Z info: Get message: THAT MAY BE UNEXPECTED RESULTS
+2025-04-28T12:34:12.651Z info: Get message: KEEP MOVING
+2025-04-28T12:34:15.433Z info: Get message: WHY NOT
+2025-04-28T12:34:17.448Z info: Get message: YOU WILL BE HAPPY YOU DID
+2025-04-28T12:34:20.821Z info: Get message: YOU WILL BE HAPPY YOU DID
+2025-04-28T12:34:23.304Z info: Get message: THAT MAY BE UNEXPECTED RESULTS
+2025-04-28T12:34:25.678Z info: Get message: DON'T BE SWAYED BY EMOTIONS
+2025-04-28T12:34:29.011Z info: Get message: TAKE IT EASY
+2025-04-28T12:34:31.261Z info: Get message: IT MAKES SENSE TO YOU
+2025-04-28T12:34:33.932Z info: Get message: THINK ABOUT IT ANOTHER WAY
+2025-04-28T12:34:37.136Z info: Get message: WON'T BE DISAPPOINTED
+2025-04-28T12:34:39.979Z info: Get message: SAVE YOUR BREATH
+2025-04-28T12:34:42.429Z info: Get message: LISTEN CAREFULLY THEN YOU'LL KNOW
+2025-04-28T12:34:44.663Z info: Get message: TRUST YOUR ORIGINAL IDEA
+2025-04-28T12:34:46.866Z info: Get message: HANDLED CAREFULLY
+2025-04-28T12:34:49.288Z info: Get message: IT IS NOT SIGNIFICANT
+2025-04-28T12:34:52.054Z info: Get message: WHAT ELSE?
+2025-04-28T12:34:53.850Z info: Get message: HAVE A REST
+2025-04-28T12:34:55.773Z info: Get message: YOU MUST ACT NOW
+2025-04-28T12:34:58.069Z info: Get message: DEAL WITH IT LATER
+2025-04-28T12:35:00.194Z info: Get message: DON'T BELIEVE
+2025-04-28T12:35:02.132Z info: Get message: WILL BE WELL
+2025-04-28T12:35:04.225Z info: Get message: DON'T WORRY ABOUT IT
+2025-04-28T12:35:06.835Z info: Get message: DEAL WITH IT LATER
+2025-04-28T12:35:09.538Z info: Get message: REALITY CHECK
+2025-04-28T12:35:11.706Z info: Get message: DON'T KNOW YET
+2025-04-28T12:35:14.454Z info: Get message: KEEP MOVING
+2025-04-28T12:35:16.690Z info: Get message: SEEK OUT MORE OPTIONS
+2025-04-28T12:35:19.543Z info: Get message: THAT MAY BE UNEXPECTED RESULTS
+2025-04-28T12:35:21.402Z info: Get message: DON'T BELIEVE
+2025-04-28T12:35:23.731Z info: Get message: HAVE A REST
+2025-04-28T12:35:25.767Z info: Get message: MAKE A REAL EFFORT
+2025-04-28T12:35:28.480Z info: Get message: DON'T BE SWAYED BY EMOTIONS
+2025-04-28T12:35:31.933Z info: Get message: IT IS NOT SIGNIFICANT
+2025-04-28T12:35:34.481Z info: Get message: A MIRACLE IS ABOUT TO HAPPEN
+2025-04-28T12:35:37.496Z info: Get message: HAVE A REST
+2025-04-28T12:35:39.699Z info: Get message: IT WILL BRING GOOD LUCK
+2025-04-28T12:35:41.715Z info: Get message: THE ANSWER IS ALL AROUND YOU
+2025-04-28T12:35:43.871Z info: Get message: IT MAKES SENSE TO YOU
+2025-04-28T12:35:46.433Z info: Get message: WILL BE WELL
+2025-04-28T12:35:51.105Z info: Get message: YOU MUST ACT NOW
+2025-04-28T12:35:53.621Z info: Get message: RECONSIDER YOUR APPROACH
+2025-04-28T13:01:09.386Z info: Get message: LET IT BE
+2025-05-01T07:09:10.811Z info: Get message: YOU WILL PAY A PRICE
+2025-05-01T07:09:20.022Z info: Get message: IT IS NOT SIGNIFICANT
+2025-05-08T02:26:52.489Z info: Get message: RECONSIDER YOUR APPROACH
+2025-05-08T05:39:14.198Z info: Get message: NOW YOU CAN
+2025-05-08T05:39:52.392Z info: Get message: THE ANSWER IS ALL AROUND YOU
+2025-05-13T03:15:59.657Z info: Get message: HAVE A REST
+2025-05-13T03:21:58.908Z info: Get message: DON'T WORRY ABOUT IT
+2025-05-13T03:22:15.583Z info: Get message: IT IS SOMETHING YOU WON'T FORGET
+2025-05-17T05:47:02.186Z info: Get message: BE BOLD
+2025-05-21T08:55:43.041Z info: Get message: YOU WILL REGRET IT
+2025-05-21T08:55:58.702Z info: Get message: DON'T BELIEVE
+2025-05-23T08:03:43.007Z info: Get message: YOU MUST ACT NOW
+2025-05-23T08:04:00.008Z info: Get message: KEEP MOVING
+2025-05-24T12:55:47.920Z info: Get message: NEED TO ADVENTURE
+2025-05-24T12:56:18.388Z info: Get message: RECONSIDER YOUR APPROACH
+2025-05-24T12:58:20.768Z info: Get message: YOU ALREADY HAVE THE ANSWER IN YOUR MIND
+2025-05-24T13:16:30.174Z info: Get message: YOU HAVE THE FINAL SAY
+2025-05-25T12:00:37.626Z info: Get message: DON'T BELIEVE
+2025-05-29T07:46:14.530Z info: image description:
+2025-05-29T07:46:15.306Z info: Get image task_id:
+2025-05-29T07:46:15.578Z info: Get image status:
+2025-05-29T07:46:17.845Z info: Get image status:
+2025-05-29T07:46:20.103Z info: Get image status:
+2025-05-29T07:46:22.386Z info: Get image status:
+2025-05-29T07:46:24.657Z info: Get image status:
+2025-05-29T07:46:26.923Z info: Get image status:
+2025-05-29T07:46:29.184Z info: Get image status:
+2025-05-29T07:46:31.454Z info: Get image status:
+2025-05-29T07:46:33.716Z info: Get image status:
+2025-05-29T07:46:33.718Z info: you image url is:
+2025-05-29T07:51:42.327Z info: image description:
+2025-05-29T07:51:43.132Z info: Get image task_id:
+2025-05-29T07:51:43.406Z info: Get image status: RUNNING
+2025-05-29T07:51:45.681Z info: Get image status: RUNNING
+2025-05-29T07:51:47.955Z info: Get image status: RUNNING
+2025-05-29T07:51:50.249Z info: Get image status: RUNNING
+2025-05-29T07:51:52.515Z info: Get image status: RUNNING
+2025-05-29T07:51:54.796Z info: Get image status: RUNNING
+2025-05-29T07:51:57.071Z info: Get image status: RUNNING
+2025-05-29T07:51:59.351Z info: Get image status: SUCCEEDED
+2025-05-29T07:51:59.352Z info: you image url is:
+2025-05-29T08:00:05.848Z info: image description: 卡通牛
+2025-05-29T08:00:06.604Z info: Get image task_id: 7e784ac0-fe2c-4175-87ea-da0eefeeccea
+2025-05-29T08:00:06.865Z info: Get image status: RUNNING
+2025-05-29T08:00:09.136Z info: Get image status: RUNNING
+2025-05-29T08:00:11.416Z info: Get image status: RUNNING
+2025-05-29T08:00:13.699Z info: Get image status: RUNNING
+2025-05-29T08:00:15.961Z info: Get image status: RUNNING
+2025-05-29T08:00:18.241Z info: Get image status: RUNNING
+2025-05-29T08:00:20.515Z info: Get image status: RUNNING
+2025-05-29T08:00:22.780Z info: Get image status: SUCCEEDED
+2025-05-29T08:00:22.781Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/f0/20250529/df08f059/22005068-4a1e-4b75-8791-595262bdb953-1-1.png?Expires=1748592021&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=FzMba2Dh6jgkIwa1AFRbi7%2FjSIk%3D
+2025-05-29T08:32:20.301Z info: image description: 小马过河
+2025-05-29T08:32:21.081Z info: Get image task_id: 2ba4f08a-d968-48ae-bbba-75d40176a8df
+2025-05-29T08:32:21.338Z info: Get image status: RUNNING
+2025-05-29T08:32:23.611Z info: Get image status: RUNNING
+2025-05-29T08:32:25.870Z info: Get image status: RUNNING
+2025-05-29T08:32:28.143Z info: Get image status: RUNNING
+2025-05-29T08:32:30.400Z info: Get image status: RUNNING
+2025-05-29T08:32:32.692Z info: Get image status: RUNNING
+2025-05-29T08:32:34.951Z info: Get image status: RUNNING
+2025-05-29T08:32:37.237Z info: Get image status: SUCCEEDED
+2025-05-29T08:32:37.238Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/33/20250529/df08f059/57e9c1fe-a078-4e20-931a-17772d8d0fa0-1-1.png?Expires=1748593956&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=g2rpTyCozD8HxlvNVo62%2F%2Fu8j9s%3D
+2025-05-29T09:01:12.029Z info: image description: 宾利汽车停在森林深处
+2025-05-29T09:01:12.792Z info: Get image task_id: 6624a298-2ab2-4ff8-8d93-c842e7de1e7a
+2025-05-29T09:01:13.044Z info: Get image status: RUNNING
+2025-05-29T09:01:15.293Z info: Get image status: RUNNING
+2025-05-29T09:01:17.557Z info: Get image status: RUNNING
+2025-05-29T09:01:19.827Z info: Get image status: RUNNING
+2025-05-29T09:01:22.099Z info: Get image status: RUNNING
+2025-05-29T09:01:24.374Z info: Get image status: RUNNING
+2025-05-29T09:01:26.642Z info: Get image status: RUNNING
+2025-05-29T09:01:28.914Z info: Get image status: SUCCEEDED
+2025-05-29T09:01:28.915Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/94/20250529/df08f059/4b6cf5eb-d681-48f3-80bb-910bd831cffc-1-1.png?Expires=1748595686&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=Cr5i5BhFULh9RWxExY1B6BYW6AQ%3D
+2025-05-29T09:47:23.470Z info: [object Object],[object Object],[object Object]
+2025-05-29T09:47:58.387Z info: IT COULD BE EXTRAORDINARY
+2025-05-29T12:12:25.242Z info: DON'T WORRY ABOUT IT
+2025-05-29T12:13:16.476Z info: image description: 孙悟空大战白骨精
+2025-05-29T12:13:17.234Z info: Get image task_id: beebe9ee-08f6-448b-800b-973d11beb306
+2025-05-29T12:13:17.497Z info: Get image status: RUNNING
+2025-05-29T12:13:19.763Z info: Get image status: RUNNING
+2025-05-29T12:13:22.020Z info: Get image status: RUNNING
+2025-05-29T12:13:24.291Z info: Get image status: RUNNING
+2025-05-29T12:13:26.544Z info: Get image status: RUNNING
+2025-05-29T12:13:28.792Z info: Get image status: RUNNING
+2025-05-29T12:13:31.067Z info: Get image status: RUNNING
+2025-05-29T12:13:33.335Z info: Get image status: SUCCEEDED
+2025-05-29T12:13:33.335Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/c2/20250529/df08f059/5a938de9-ae67-4b0c-967d-be7961a73275-1-1.png?Expires=1748607211&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=120NnVRELMIP8m%2Brw5%2FViW16qFo%3D
+2025-05-29T12:20:35.328Z info: IT COULD BE EXTRAORDINARY
+2025-05-29T12:21:19.714Z info: image description: 乐园
+2025-05-29T12:21:20.784Z info: Get image task_id: fda53e27-de7d-4760-86b1-91b6c20b8708
+2025-05-29T12:21:21.030Z info: Get image status: RUNNING
+2025-05-29T12:21:23.273Z info: Get image status: RUNNING
+2025-05-29T12:21:25.535Z info: Get image status: RUNNING
+2025-05-29T12:21:27.789Z info: Get image status: RUNNING
+2025-05-29T12:21:30.024Z info: Get image status: RUNNING
+2025-05-29T12:21:32.303Z info: Get image status: RUNNING
+2025-05-29T12:21:34.553Z info: Get image status: RUNNING
+2025-05-29T12:21:36.811Z info: Get image status: SUCCEEDED
+2025-05-29T12:21:36.811Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/c3/20250529/df08f059/6c75d079-97ba-4c59-9f78-d46f56b90232-1-1.png?Expires=1748607694&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=cCwOFXcA8gm4pqp6ucNlimiq4Q0%3D
+2025-05-30T00:42:55.040Z info: MAKE A CHANGE
+2025-05-30T06:00:39.473Z info: BE PROACTIVE
+2025-05-30T06:01:17.804Z info: NEED TO ADVENTURE
+2025-05-30T12:11:33.873Z info: ONLY IN YOUR DREAMS
+2025-05-30T12:12:46.025Z info: image description: 一个兰博基尼跑车停在森林河边
+2025-05-30T12:12:46.944Z info: Get image task_id: f62ebad4-a99c-47b5-afd6-1a5e1b13f621
+2025-05-30T12:12:47.211Z info: Get image status: RUNNING
+2025-05-30T12:12:49.483Z info: Get image status: RUNNING
+2025-05-30T12:12:51.734Z info: Get image status: RUNNING
+2025-05-30T12:12:53.998Z info: Get image status: RUNNING
+2025-05-30T12:12:56.269Z info: Get image status: RUNNING
+2025-05-30T12:12:58.525Z info: Get image status: RUNNING
+2025-05-30T12:13:00.806Z info: Get image status: RUNNING
+2025-05-30T12:13:03.100Z info: Get image status: RUNNING
+2025-05-30T12:13:05.397Z info: Get image status: SUCCEEDED
+2025-05-30T12:13:05.397Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/05/20250530/df08f059/065aa508-18bb-45b6-a4d8-822613a91599-1-1.png?Expires=1748693581&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=FAxLNYdAMN2qvCqVqOFtFK%2Bkcms%3D
+2025-05-30T13:11:26.755Z info: YOU MUST ACT NOW
+2025-05-31T13:15:21.869Z info: A STRONG COMMITMENT WILL ACHIEVE GOOD RESULTS
+2025-06-01T11:33:29.249Z info: YOU WILL PAY A PRICE
+2025-06-01T11:33:36.280Z info: DON'T DOUBT IT
+2025-06-01T11:33:40.935Z info: REALITY CHECK
+2025-06-01T11:33:44.981Z info: LET IT BE
+2025-06-01T12:01:03.430Z info: REALITY CHECK
+2025-06-01T12:01:46.740Z info: image description: 奥迪超跑在公路上高速行驶
+2025-06-01T12:01:47.509Z info: Get image task_id: 31a2f95c-8178-4496-bf53-13842caf2944
+2025-06-01T12:01:47.778Z info: Get image status: RUNNING
+2025-06-01T12:01:50.038Z info: Get image status: RUNNING
+2025-06-01T12:01:52.302Z info: Get image status: RUNNING
+2025-06-01T12:01:54.564Z info: Get image status: RUNNING
+2025-06-01T12:01:56.827Z info: Get image status: RUNNING
+2025-06-01T12:01:59.084Z info: Get image status: RUNNING
+2025-06-01T12:02:01.368Z info: Get image status: RUNNING
+2025-06-01T12:02:03.623Z info: Get image status: SUCCEEDED
+2025-06-01T12:02:03.623Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/83/20250601/df08f059/a66781cc-76ae-4310-90c1-4eed47aad143-1-1.png?Expires=1748865721&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=kDvIJF7zvwYj01sDQHHecjsbJjI%3D
+2025-06-04T13:48:27.865Z info: BE PATIENT
+2025-06-04T13:48:38.296Z info: BE PATIENT
+2025-06-04T13:48:49.450Z info: SEEK OUT MORE OPTIONS
+2025-06-04T13:49:36.976Z info: image description: 猫咪大战
+2025-06-04T13:49:37.746Z info: Get image task_id: fe9f2655-2594-4053-a6ca-00d280ead288
+2025-06-04T13:49:38.017Z info: Get image status: RUNNING
+2025-06-04T13:49:40.285Z info: Get image status: RUNNING
+2025-06-04T13:49:42.546Z info: Get image status: RUNNING
+2025-06-04T13:49:44.830Z info: Get image status: RUNNING
+2025-06-04T13:49:47.111Z info: Get image status: RUNNING
+2025-06-04T13:49:49.377Z info: Get image status: RUNNING
+2025-06-04T13:49:51.631Z info: Get image status: RUNNING
+2025-06-04T13:49:53.895Z info: Get image status: SUCCEEDED
+2025-06-04T13:49:53.895Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/43/20250604/df08f059/42d4db7d-757b-4d17-83ee-c46dc9bcba20-1-1.png?Expires=1749131392&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=hVSx2jPiOnHVCjm7%2F3lUhzHPVf4%3D
+2025-06-04T13:50:39.008Z info: image description: iqoo12手机
+2025-06-04T13:50:40.475Z info: Get image task_id: 313395b4-a706-4f39-9d0c-38a7446d470b
+2025-06-04T13:50:40.758Z info: Get image status: RUNNING
+2025-06-04T13:50:43.038Z info: Get image status: RUNNING
+2025-06-04T13:50:45.307Z info: Get image status: RUNNING
+2025-06-04T13:50:47.604Z info: Get image status: RUNNING
+2025-06-04T13:50:49.892Z info: Get image status: RUNNING
+2025-06-04T13:50:52.536Z info: Get image status: RUNNING
+2025-06-04T13:50:54.796Z info: Get image status: RUNNING
+2025-06-04T13:50:57.062Z info: Get image status: SUCCEEDED
+2025-06-04T13:50:57.062Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/1f/20250604/df08f059/fd070cbb-2ef7-4474-a51f-2c873f39b277-1-1.png?Expires=1749131454&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=Su3RZWE%2F%2Fi%2FjDjkGBHmhm4rtiuc%3D
+2025-06-04T14:15:55.099Z info: IT WILL BRING GOOD LUCK
+2025-06-04T14:22:55.046Z info: image description: 都市丽人
+2025-06-04T14:22:55.879Z info: Get image task_id: c837bacb-3181-4c01-bdc3-7106b33445e2
+2025-06-04T14:22:56.157Z info: Get image status: RUNNING
+2025-06-04T14:22:58.440Z info: Get image status: RUNNING
+2025-06-04T14:23:00.723Z info: Get image status: RUNNING
+2025-06-04T14:23:03.013Z info: Get image status: RUNNING
+2025-06-04T14:23:05.305Z info: Get image status: RUNNING
+2025-06-04T14:23:07.589Z info: Get image status: RUNNING
+2025-06-04T14:23:10.241Z info: Get image status: RUNNING
+2025-06-04T14:23:12.511Z info: Get image status: SUCCEEDED
+2025-06-04T14:23:12.511Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/c4/20250604/df08f059/f871e753-5a0f-4acb-9064-09aa5515750b-1-1.png?Expires=1749133391&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=FHHrnDd8x8V%2FPbjJH0mboVklij0%3D
+2025-06-04T14:23:32.945Z info: YOU WILL BE DISAPPOINTED
+2025-06-04T14:24:06.572Z info: NEED TO ADVENTURE
+2025-06-04T14:24:11.592Z info: THE ANSWER IS ALL AROUND YOU
+2025-06-04T14:29:47.462Z info: THAT MAY BE UNEXPECTED RESULTS
+2025-06-04T14:29:52.553Z info: SAVE YOUR BREATH
+2025-06-04T14:30:08.920Z info: image description: 漂亮女生
+2025-06-04T14:30:09.742Z info: Get image task_id: 5a1f6f92-27cc-429f-b663-4b17af86fdc0
+2025-06-04T14:30:10.020Z info: Get image status: RUNNING
+2025-06-04T14:30:12.312Z info: Get image status: RUNNING
+2025-06-04T14:30:14.587Z info: Get image status: RUNNING
+2025-06-04T14:30:16.863Z info: Get image status: RUNNING
+2025-06-04T14:30:19.136Z info: Get image status: RUNNING
+2025-06-04T14:30:21.420Z info: Get image status: RUNNING
+2025-06-04T14:30:23.700Z info: Get image status: RUNNING
+2025-06-04T14:30:26.001Z info: Get image status: SUCCEEDED
+2025-06-04T14:30:26.001Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/dc/20250604/df08f059/22eb5bd7-9c47-4faf-a191-1a474abd0336-1-1.png?Expires=1749133823&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=fZkZqI3ivDWw%2B9izNJvzBntzJHk%3D
+2025-06-04T15:08:04.495Z info: TAKE THE LONG VIEW
+2025-06-05T02:02:18.345Z info: IT WILL BRING GOOD LUCK
+2025-06-06T02:12:05.548Z info: SEEK OUT MORE OPTIONS
+2025-06-06T03:02:05.283Z info: image description: 晴朗夜空中的月亮
+2025-06-06T03:02:06.106Z info: Get image task_id: a1171771-7cab-4019-8333-9a83e2ee5b51
+2025-06-06T03:02:06.378Z info: Get image status: RUNNING
+2025-06-06T03:02:08.647Z info: Get image status: RUNNING
+2025-06-06T03:02:10.890Z info: Get image status: RUNNING
+2025-06-06T03:02:13.161Z info: Get image status: RUNNING
+2025-06-06T03:02:15.444Z info: Get image status: RUNNING
+2025-06-06T03:02:17.734Z info: Get image status: RUNNING
+2025-06-06T03:02:20.030Z info: Get image status: RUNNING
+2025-06-06T03:02:22.305Z info: Get image status: SUCCEEDED
+2025-06-06T03:02:22.306Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/b2/20250606/df08f059/bb4b4dd4-abd9-41a2-a42b-3d579a4d8990-1-1.png?Expires=1749265339&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=0nGrAgAejviCIsJUykephsmEaig%3D
+2025-06-06T03:04:58.294Z info: image description: 蜜蜂采蜜特写镜头
+2025-06-06T03:04:59.028Z info: Get image task_id: 5cf40279-e8a1-4511-a3f3-383d19d51281
+2025-06-06T03:04:59.269Z info: Get image status: RUNNING
+2025-06-06T03:05:01.495Z info: Get image status: RUNNING
+2025-06-06T03:05:03.748Z info: Get image status: RUNNING
+2025-06-06T03:05:05.997Z info: Get image status: RUNNING
+2025-06-06T03:05:08.220Z info: Get image status: RUNNING
+2025-06-06T03:05:10.467Z info: Get image status: RUNNING
+2025-06-06T03:05:12.720Z info: Get image status: RUNNING
+2025-06-06T03:05:14.966Z info: Get image status: RUNNING
+2025-06-06T03:05:17.195Z info: Get image status: SUCCEEDED
+2025-06-06T03:05:17.195Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/59/20250606/df08f059/3fafd002-cf7a-4989-8b4f-0d125ecfa3a7-1-1.png?Expires=1749265514&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=XfGx%2FyGqpbyQ9QHN1LDAAAHWetY%3D
+2025-06-06T03:07:18.430Z info: image description: 蜜蜂采蜜
+2025-06-06T03:07:19.203Z info: Get image task_id: 88f347bc-e4cd-49c3-9cf7-1cec6dad4061
+2025-06-06T03:07:19.459Z info: Get image status: RUNNING
+2025-06-06T03:07:21.720Z info: Get image status: RUNNING
+2025-06-06T03:07:23.990Z info: Get image status: RUNNING
+2025-06-06T03:07:26.250Z info: Get image status: RUNNING
+2025-06-06T03:07:28.534Z info: Get image status: RUNNING
+2025-06-06T03:07:30.800Z info: Get image status: RUNNING
+2025-06-06T03:07:33.088Z info: Get image status: RUNNING
+2025-06-06T03:07:35.375Z info: Get image status: SUCCEEDED
+2025-06-06T03:07:35.376Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/63/20250606/df08f059/5b643038-fbc7-432a-8292-3edde4651070-1-1.png?Expires=1749265654&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=UTHLU9VOxIS5OkfGo%2FluD18vFuU%3D
+2025-06-06T03:09:11.307Z info: image description: 夜空中的月光
+2025-06-06T03:09:11.990Z info: Get image task_id: 12ccc00d-f279-4daa-bdc9-a5731d8939a4
+2025-06-06T03:09:12.230Z info: Get image status: RUNNING
+2025-06-06T03:09:14.457Z info: Get image status: RUNNING
+2025-06-06T03:09:16.677Z info: Get image status: RUNNING
+2025-06-06T03:09:18.902Z info: Get image status: RUNNING
+2025-06-06T03:09:21.158Z info: Get image status: RUNNING
+2025-06-06T03:09:23.404Z info: Get image status: RUNNING
+2025-06-06T03:09:25.648Z info: Get image status: RUNNING
+2025-06-06T03:09:27.897Z info: Get image status: SUCCEEDED
+2025-06-06T03:09:27.898Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/d8/20250606/df08f059/2e2609e8-2db3-40c1-9c38-41dfe5381453-1-1.png?Expires=1749265766&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=TbUpu%2FHqOb0xwsnN%2F0E7oXXXFLY%3D
+2025-06-06T03:10:31.064Z info: image description: 夜空中的月光
+2025-06-06T03:10:31.829Z info: Get image task_id: 2ccbd5ce-7e4b-42ea-9873-38a74df0b8d7
+2025-06-06T03:10:32.093Z info: Get image status: RUNNING
+2025-06-06T03:10:34.359Z info: Get image status: RUNNING
+2025-06-06T03:10:36.619Z info: Get image status: RUNNING
+2025-06-06T03:10:38.860Z info: Get image status: RUNNING
+2025-06-06T03:10:41.120Z info: Get image status: RUNNING
+2025-06-06T03:10:43.382Z info: Get image status: RUNNING
+2025-06-06T03:10:45.623Z info: Get image status: RUNNING
+2025-06-06T03:10:47.895Z info: Get image status: SUCCEEDED
+2025-06-06T03:10:47.895Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/4f/20250606/df08f059/3935b2b9-604a-4017-b5ae-7522a080c525-1-1.png?Expires=1749265846&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=%2Bdg2TxMvZYDC7dyionriIKXwia0%3D
+2025-06-06T03:10:50.187Z info: you image url is: /images/generated-image-1749179450185.png
+2025-06-06T03:12:23.639Z info: image description: 蜜蜂采蜜特写镜头
+2025-06-06T03:12:24.375Z info: Get image task_id: 5ac581f2-d538-49b9-8341-bef43a926a11
+2025-06-06T03:12:24.630Z info: Get image status: RUNNING
+2025-06-06T03:12:26.892Z info: Get image status: RUNNING
+2025-06-06T03:12:29.147Z info: Get image status: RUNNING
+2025-06-06T03:12:31.398Z info: Get image status: RUNNING
+2025-06-06T03:12:33.664Z info: Get image status: RUNNING
+2025-06-06T03:12:35.896Z info: Get image status: RUNNING
+2025-06-06T03:12:38.143Z info: Get image status: RUNNING
+2025-06-06T03:12:40.380Z info: Get image status: RUNNING
+2025-06-06T03:12:42.625Z info: Get image status: SUCCEEDED
+2025-06-06T03:12:42.626Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/ed/20250606/df08f059/03370a33-6a56-43dc-8b20-843f2c24a0a6-1-1.png?Expires=1749265959&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=dqOXNRsPXSlFlSMaDl3A3%2FzLBCE%3D
+2025-06-06T03:12:44.828Z info: you image url is: /images/generated-image-1749179564827.png
+2025-06-06T03:14:48.987Z info: image description: 蝴蝶飞舞特写镜头
+2025-06-06T03:14:49.776Z info: Get image task_id: 0df9bd97-94c3-4c11-9fd4-a779a0e85f7f
+2025-06-06T03:14:50.021Z info: Get image status: RUNNING
+2025-06-06T03:14:52.283Z info: Get image status: RUNNING
+2025-06-06T03:14:54.506Z info: Get image status: RUNNING
+2025-06-06T03:14:56.764Z info: Get image status: RUNNING
+2025-06-06T03:14:59.003Z info: Get image status: RUNNING
+2025-06-06T03:15:01.258Z info: Get image status: RUNNING
+2025-06-06T03:15:03.506Z info: Get image status: RUNNING
+2025-06-06T03:15:05.752Z info: Get image status: SUCCEEDED
+2025-06-06T03:15:05.752Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/fb/20250606/df08f059/846a9475-efc1-4f59-b638-0fb19c19d584-1-1.png?Expires=1749266103&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=Mrql%2FQEXHvCVMoAZXQL8fEM11HM%3D
+2025-06-06T03:15:07.977Z info: you image url is: /images/generated-image-1749179707976.png
+2025-06-06T03:21:47.354Z info: image description: 雪花
+2025-06-06T03:21:48.114Z info: Get image task_id: 45160c82-4aad-4724-a184-acd135ed940c
+2025-06-06T03:21:48.396Z info: Get image status: RUNNING
+2025-06-06T03:21:50.655Z info: Get image status: RUNNING
+2025-06-06T03:21:52.929Z info: Get image status: RUNNING
+2025-06-06T03:21:55.200Z info: Get image status: RUNNING
+2025-06-06T03:21:57.457Z info: Get image status: RUNNING
+2025-06-06T03:21:59.730Z info: Get image status: RUNNING
+2025-06-06T03:22:01.995Z info: Get image status: RUNNING
+2025-06-06T03:22:04.247Z info: Get image status: SUCCEEDED
+2025-06-06T03:22:04.248Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/df/20250606/df08f059/571434f1-cf23-4da0-aa49-8cec822859c3-1-1.png?Expires=1749266522&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=GlKdiZEvwyIVQVF6oDW3qgZ0ViE%3D
+2025-06-06T03:22:06.396Z info: you image url is: /images/generated-image-1749180126394.png
+2025-06-06T03:30:21.466Z info: image description: 雪地里的老虎
+2025-06-06T03:30:23.071Z info: Get image task_id: d779f098-2398-48e8-b8d5-9b1818446e64
+2025-06-06T03:30:23.336Z info: Get image status: RUNNING
+2025-06-06T03:30:25.586Z info: Get image status: RUNNING
+2025-06-06T03:30:27.862Z info: Get image status: RUNNING
+2025-06-06T03:30:30.140Z info: Get image status: RUNNING
+2025-06-06T03:30:32.466Z info: Get image status: RUNNING
+2025-06-06T03:30:34.760Z info: Get image status: RUNNING
+2025-06-06T03:30:37.044Z info: Get image status: RUNNING
+2025-06-06T03:30:39.312Z info: Get image status: RUNNING
+2025-06-06T03:30:41.573Z info: Get image status: SUCCEEDED
+2025-06-06T03:30:41.574Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/1f/20250606/df08f059/c56cf691-bc43-4a99-8610-988f43779318-1-1.png?Expires=1749267038&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=FksL8linjTHGoraHu%2FU%2BZOzraZM%3D
+2025-06-06T03:30:43.435Z info: you image url is: /images/generated-image-1749180643435.png
+2025-06-08T08:55:48.799Z info: image description: 孙悟空吃蟠桃
+2025-06-08T08:55:49.766Z info: Get image task_id: 53e9d6df-8d14-46d5-8abf-19fa4e92fd85
+2025-06-08T08:55:50.064Z info: Get image status: RUNNING
+2025-06-08T08:55:52.381Z info: Get image status: RUNNING
+2025-06-08T08:55:54.724Z info: Get image status: RUNNING
+2025-06-08T08:55:57.062Z info: Get image status: RUNNING
+2025-06-08T08:55:59.389Z info: Get image status: RUNNING
+2025-06-08T08:56:01.708Z info: Get image status: RUNNING
+2025-06-08T08:56:04.021Z info: Get image status: RUNNING
+2025-06-08T08:56:06.357Z info: Get image status: SUCCEEDED
+2025-06-08T08:56:06.357Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/64/20250608/df08f059/59c63b43-8333-464f-8213-6799b27432df-1-1.png?Expires=1749459364&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=cf135IuxKIjIZOBB6GeKW6Fh07I%3D
+2025-06-08T08:56:08.935Z info: you image url is: /images/generated-image-1749372968934.png
+2025-06-08T08:56:32.485Z info: image description: 猪八戒
+2025-06-08T08:56:33.353Z info: Get image task_id: ac433743-70ee-41f7-8995-e0d28c5b8dfd
+2025-06-08T08:56:33.647Z info: Get image status: RUNNING
+2025-06-08T08:56:35.957Z info: Get image status: RUNNING
+2025-06-08T08:56:38.292Z info: Get image status: RUNNING
+2025-06-08T08:56:40.627Z info: Get image status: RUNNING
+2025-06-08T08:56:42.918Z info: Get image status: RUNNING
+2025-06-08T08:56:45.218Z info: Get image status: RUNNING
+2025-06-08T08:56:47.519Z info: Get image status: RUNNING
+2025-06-08T08:56:49.830Z info: Get image status: RUNNING
+2025-06-08T08:56:52.132Z info: Get image status: SUCCEEDED
+2025-06-08T08:56:52.132Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/25/20250608/df08f059/38aa6574-37e9-4cd2-99c4-4e652a1048fc-1-1.png?Expires=1749459409&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=fUp9aOPaYuPsqYq2ApORpi%2F31PQ%3D
+2025-06-08T08:56:54.380Z info: you image url is: /images/generated-image-1749373014378.png
+2025-06-08T08:57:54.554Z info: image description: 小蝌蚪找妈妈
+2025-06-08T08:57:55.541Z info: Get image task_id: 9d710f02-ebbf-4ba2-9cd4-2dce0f95484d
+2025-06-08T08:57:55.814Z info: Get image status: RUNNING
+2025-06-08T08:57:58.066Z info: Get image status: RUNNING
+2025-06-08T08:58:00.738Z info: Get image status: RUNNING
+2025-06-08T08:58:03.017Z info: Get image status: RUNNING
+2025-06-08T08:58:05.299Z info: Get image status: RUNNING
+2025-06-08T08:58:07.578Z info: Get image status: RUNNING
+2025-06-08T08:58:09.840Z info: Get image status: RUNNING
+2025-06-08T08:58:12.096Z info: Get image status: SUCCEEDED
+2025-06-08T08:58:12.097Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/21/20250608/df08f059/62a878bf-a103-4b85-9bd5-036fc69d4a83-1-1.png?Expires=1749459490&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=Ht09egRmqpkm9lJqNRilI%2B0t7LE%3D
+2025-06-08T08:58:14.176Z info: you image url is: /images/generated-image-1749373094175.png
+2025-06-08T08:59:56.916Z info: image description: 迈凯伦跑车停在森林大道
+2025-06-08T08:59:57.632Z info: Get image task_id: cf114c5f-76b4-4cd6-b38d-04dd9f7e346d
+2025-06-08T08:59:57.857Z info: Get image status: RUNNING
+2025-06-08T09:00:00.101Z info: Get image status: RUNNING
+2025-06-08T09:00:02.339Z info: Get image status: RUNNING
+2025-06-08T09:00:04.600Z info: Get image status: RUNNING
+2025-06-08T09:00:06.856Z info: Get image status: RUNNING
+2025-06-08T09:00:09.118Z info: Get image status: RUNNING
+2025-06-08T09:00:11.351Z info: Get image status: RUNNING
+2025-06-08T09:00:13.609Z info: Get image status: RUNNING
+2025-06-08T09:00:15.858Z info: Get image status: SUCCEEDED
+2025-06-08T09:00:15.858Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/86/20250608/df08f059/9ac6dc19-d14a-4110-9718-a48096ef5811-1-1.png?Expires=1749459612&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=8QBdSa99KY70zlaQTtwL6JT8rAs%3D
+2025-06-08T09:00:18.940Z info: you image url is: /images/generated-image-1749373218939.png
+2025-06-08T09:01:14.696Z info: image description: 兰博基尼跑车停在森林大道
+2025-06-08T09:01:15.419Z info: Get image task_id: 8e394f66-2c43-40a7-a963-81dbce03a3ee
+2025-06-08T09:01:15.677Z info: Get image status: RUNNING
+2025-06-08T09:01:17.929Z info: Get image status: RUNNING
+2025-06-08T09:01:20.197Z info: Get image status: RUNNING
+2025-06-08T09:01:22.458Z info: Get image status: RUNNING
+2025-06-08T09:01:24.742Z info: Get image status: RUNNING
+2025-06-08T09:01:27.008Z info: Get image status: RUNNING
+2025-06-08T09:01:29.289Z info: Get image status: RUNNING
+2025-06-08T09:01:31.553Z info: Get image status: SUCCEEDED
+2025-06-08T09:01:31.553Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/4d/20250608/df08f059/fd63d16b-b883-43d2-97ef-1258412f3401-1-1.png?Expires=1749459689&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=StP8qSd3k3JzA%2FEOmLNHz%2BiN8xg%3D
+2025-06-08T09:01:34.674Z info: you image url is: /images/generated-image-1749373294673.png
+2025-06-09T01:38:57.383Z info: YOU MUST ACT NOW
+2025-06-09T02:42:27.916Z info: A MIRACLE IS ABOUT TO HAPPEN
+2025-06-09T13:38:35.483Z info: ONLY IN YOUR DREAMS
+2025-06-09T13:47:05.980Z info: image description: 
+2025-06-11T03:20:17.746Z info: TAKE THE CHANCE
+2025-06-11T22:49:45.556Z info: YOU HAVE THE FINAL SAY
+2025-06-12T07:21:04.755Z info: TAKE THE CHANCE
+2025-06-12T07:21:36.631Z info: image description: 雪地里的胖老虎
+2025-06-12T07:21:37.393Z info: Get image task_id: 9cf6d7eb-7f42-4f47-9a71-a3775728c2fd
+2025-06-12T07:21:37.617Z info: Get image status: RUNNING
+2025-06-12T07:21:39.878Z info: Get image status: RUNNING
+2025-06-12T07:21:42.122Z info: Get image status: RUNNING
+2025-06-12T07:21:44.364Z info: Get image status: RUNNING
+2025-06-12T07:21:46.618Z info: Get image status: RUNNING
+2025-06-12T07:21:48.862Z info: Get image status: RUNNING
+2025-06-12T07:21:51.093Z info: Get image status: RUNNING
+2025-06-12T07:21:53.337Z info: Get image status: RUNNING
+2025-06-12T07:21:55.593Z info: Get image status: SUCCEEDED
+2025-06-12T07:21:55.593Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/ff/20250612/df08f059/b281a2d2-0265-4c7e-b530-0aae36465d34-1-1.png?Expires=1749799313&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=pS%2FyIwlIkfV9K8k6KsAZcKp%2BwS4%3D
+2025-06-12T07:22:00.537Z info: you image url is: /images/generated-image-1749712920536.png
+2025-06-12T07:23:25.351Z info: DON'T BE SWAYED BY EMOTIONS
+2025-06-12T07:23:27.445Z info: YOU MUST ACT NOW
+2025-06-12T07:42:50.153Z info: image description: 雪花特写
+2025-06-12T07:42:51.035Z info: Get image task_id: d6d90da9-faf0-4b04-bb01-07bcdc941864
+2025-06-12T07:42:51.291Z info: Get image status: PENDING
+2025-06-12T07:42:53.578Z info: Get image status: PENDING
+2025-06-12T07:42:55.862Z info: Get image status: PENDING
+2025-06-12T07:42:58.131Z info: Get image status: PENDING
+2025-06-12T07:43:00.401Z info: Get image status: RUNNING
+2025-06-12T07:43:02.685Z info: Get image status: RUNNING
+2025-06-12T07:43:04.959Z info: Get image status: RUNNING
+2025-06-12T07:43:07.221Z info: Get image status: RUNNING
+2025-06-12T07:43:09.499Z info: Get image status: RUNNING
+2025-06-12T07:43:11.784Z info: Get image status: RUNNING
+2025-06-12T07:43:14.052Z info: Get image status: RUNNING
+2025-06-12T07:43:16.315Z info: Get image status: SUCCEEDED
+2025-06-12T07:43:16.315Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/f9/20250612/df08f059/8256ad01-0dd7-4a27-b343-9cdef77539fd-1-1.png?Expires=1749800593&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=mSCHrFgVAIH5wzt5UEpzPkd%2FL1Y%3D
+2025-06-12T07:43:18.353Z info: you image url is: /images/generated-image-1749714198350.png
+2025-06-12T08:39:09.036Z info: TRUST YOUR INTUITION
+2025-06-13T02:08:13.023Z info: WON'T BE DISAPPOINTED
+2025-06-13T06:09:17.346Z info: DON'T KNOW YET
+2025-06-15T11:56:05.438Z info: IT WILL BRING GOOD LUCK
+2025-06-16T01:42:26.236Z info: DON'T DOUBT IT
+2025-06-16T01:45:57.889Z info: NOW YOU CAN
+2025-06-17T01:35:10.677Z info: DON'T WORRY ABOUT IT
+2025-06-17T03:05:25.042Z info: IT MAKES SENSE TO YOU
+2025-06-17T05:40:07.697Z info: DON'T DOUBT IT
+2025-06-17T12:37:37.663Z info: KEEP MOVING
+2025-06-18T12:48:03.173Z info: TAKE THE CHANCE
+2025-06-18T12:52:35.748Z info: image description: 夏日明亮的夜晚
+2025-06-18T12:52:36.635Z info: Get image task_id: b67738d0-97c4-41eb-9627-0412ed06b9c0
+2025-06-18T12:52:36.932Z info: Get image status: RUNNING
+2025-06-18T12:52:39.223Z info: Get image status: RUNNING
+2025-06-18T12:52:41.520Z info: Get image status: RUNNING
+2025-06-18T12:52:43.794Z info: Get image status: RUNNING
+2025-06-18T12:52:46.103Z info: Get image status: RUNNING
+2025-06-18T12:52:48.754Z info: Get image status: RUNNING
+2025-06-18T12:52:51.032Z info: Get image status: SUCCEEDED
+2025-06-18T12:52:51.032Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/5f/20250618/df08f059/34030976-533d-4a9e-91ba-78d3ae325c6b-1-1.png?Expires=1750337569&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=VWScTJdunS1Ya5WzVypGrahFrNw%3D
+2025-06-18T12:52:52.731Z info: you image url is: /images/generated-image-1750251172731.png
+2025-06-18T12:53:11.470Z info: DON'T WASTE TIME
+2025-06-19T01:24:43.282Z info: DON'T BELIEVE
+2025-06-19T03:33:46.229Z info: A MIRACLE IS ABOUT TO HAPPEN
+2025-06-19T07:43:02.956Z info: MAKE A CHANGE
+2025-06-19T07:51:36.037Z info: image description: 森林里下了大雪
+2025-06-19T07:51:37.156Z info: Get image task_id: ef71f908-554b-4e51-b03c-644865d09d89
+2025-06-19T07:51:37.460Z info: Get image status: RUNNING
+2025-06-19T07:51:39.766Z info: Get image status: RUNNING
+2025-06-19T07:51:42.066Z info: Get image status: RUNNING
+2025-06-19T07:51:44.364Z info: Get image status: RUNNING
+2025-06-19T07:51:46.701Z info: Get image status: RUNNING
+2025-06-19T07:51:49.035Z info: Get image status: RUNNING
+2025-06-19T07:51:51.751Z info: Get image status: RUNNING
+2025-06-19T07:51:54.056Z info: Get image status: SUCCEEDED
+2025-06-19T07:51:54.056Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/4e/20250619/df08f059/9eeba8ca-8faf-43cc-a5ec-5e705ccfc0cd-1-1.png?Expires=1750405911&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=DnxkukSYjbI3LTm4ZfL3tt4hv7c%3D
+2025-06-19T07:51:57.425Z info: you image url is: /images/generated-image-1750319517424.png
+2025-06-19T07:56:51.100Z info: TRUST YOUR INTUITION
+2025-06-19T07:57:10.331Z info: IT IS NOT SIGNIFICANT
+2025-06-20T02:36:16.402Z info: LET IT BE
+2025-06-21T01:15:42.474Z info: WHY NOT
+2025-06-21T01:15:49.213Z info: YOU ALREADY HAVE THE ANSWER IN YOUR MIND
+2025-06-21T01:15:54.581Z info: TRUST YOUR INTUITION
+2025-06-21T01:16:13.726Z info: HAVE A REST
+2025-06-22T08:52:38.598Z info: A STRONG COMMITMENT WILL ACHIEVE GOOD RESULTS
+2025-06-23T03:02:23.646Z info: DEAL WITH IT LATER
+2025-06-23T03:02:50.741Z info: DON'T BELIEVE
+2025-06-24T05:54:41.742Z info: BE PROACTIVE
+2025-06-25T09:10:29.605Z info: TRUST YOUR INTUITION
+2025-06-25T09:11:10.953Z info: YOU ALREADY HAVE THE ANSWER IN YOUR MIND
+2025-06-25T13:10:25.656Z info: NEED TO ADVENTURE
+2025-06-26T00:42:49.588Z info: DON'T WORRY ABOUT IT
+2025-06-26T02:56:52.792Z info: YOU MUST ACT NOW
+2025-06-26T07:35:00.033Z info: TAKE THE CHANCE
+2025-06-26T08:43:14.553Z info: image description: 烈日炎炎的夏季
+2025-06-26T08:43:15.342Z info: Get image task_id: d88dd743-d610-47fe-b0c4-6f6b0f0dbd19
+2025-06-26T08:43:15.585Z info: Get image status: RUNNING
+2025-06-26T08:43:17.855Z info: Get image status: RUNNING
+2025-06-26T08:43:20.107Z info: Get image status: RUNNING
+2025-06-26T08:43:22.351Z info: Get image status: RUNNING
+2025-06-26T08:43:24.611Z info: Get image status: RUNNING
+2025-06-26T08:43:26.875Z info: Get image status: RUNNING
+2025-06-26T08:43:29.110Z info: Get image status: RUNNING
+2025-06-26T08:43:31.349Z info: Get image status: RUNNING
+2025-06-26T08:43:33.580Z info: Get image status: SUCCEEDED
+2025-06-26T08:43:33.580Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/3e/20250626/df08f059/43743ec9-e017-4f0d-9f57-6c67efba7601-1-1.png?Expires=1751013810&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=hlZzpgTaq2hoICD956VPCcNHjRw%3D
+2025-06-26T08:43:36.534Z info: you image url is: /images/generated-image-1750927416533.png
+2025-06-26T08:45:13.594Z info: image description: 鹅毛大雪
+2025-06-26T08:45:14.397Z info: Get image task_id: ac429bf8-d29b-47fd-9480-d7859399c892
+2025-06-26T08:45:14.650Z info: Get image status: RUNNING
+2025-06-26T08:45:16.916Z info: Get image status: RUNNING
+2025-06-26T08:45:19.190Z info: Get image status: RUNNING
+2025-06-26T08:45:21.461Z info: Get image status: RUNNING
+2025-06-26T08:45:23.729Z info: Get image status: RUNNING
+2025-06-26T08:45:26.002Z info: Get image status: RUNNING
+2025-06-26T08:45:28.278Z info: Get image status: RUNNING
+2025-06-26T08:45:30.567Z info: Get image status: SUCCEEDED
+2025-06-26T08:45:30.567Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/a5/20250626/df08f059/357c9d93-d349-4e74-8938-8464fa67b920-1-1.png?Expires=1751013927&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=i66tVukhOiD5HfC4lmO2rGY7jdQ%3D
+2025-06-26T08:45:32.693Z info: you image url is: /images/generated-image-1750927532692.png
+2025-06-26T09:32:56.049Z info: image description: 壮观的瀑布
+2025-06-26T09:32:56.865Z info: Get image task_id: d99dba9e-18af-48c2-a818-9f0f74782edf
+2025-06-26T09:32:57.098Z info: Get image status: RUNNING
+2025-06-26T09:32:59.350Z info: Get image status: RUNNING
+2025-06-26T09:33:01.623Z info: Get image status: RUNNING
+2025-06-26T09:33:03.877Z info: Get image status: RUNNING
+2025-06-26T09:33:06.123Z info: Get image status: RUNNING
+2025-06-26T09:33:08.393Z info: Get image status: RUNNING
+2025-06-26T09:33:10.644Z info: Get image status: RUNNING
+2025-06-26T09:33:12.897Z info: Get image status: SUCCEEDED
+2025-06-26T09:33:12.897Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/f4/20250626/df08f059/05efa866-58e8-454b-96a4-3cd5a0015775-1-1.png?Expires=1751016790&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=aMYnCz5NWo0JRIWNz%2FAKIw9d1C4%3D
+2025-06-26T09:33:15.368Z info: you image url is: /images/generated-image-1750930395366.png
+2025-06-26T11:55:51.125Z info: HAVE A REST
+2025-06-26T13:32:14.466Z info: KEEP MOVING
+2025-06-26T13:33:34.513Z info: IT IS SOMETHING YOU WON'T FORGET
+2025-06-26T13:33:36.463Z info: BE PROACTIVE
+2025-06-26T13:33:43.962Z info: YOUR ACTIONS WILL IMPROVE THINGS
+2025-06-26T13:34:37.920Z info: IT IS NOT SIGNIFICANT
+2025-06-26T13:35:48.491Z info: image description: 春天百花盛开
+2025-06-26T13:35:49.380Z info: Get image task_id: c97aef10-8a8a-4969-8ca9-cf7bf92abcbc
+2025-06-26T13:35:49.672Z info: Get image status: RUNNING
+2025-06-26T13:35:51.949Z info: Get image status: RUNNING
+2025-06-26T13:35:54.231Z info: Get image status: RUNNING
+2025-06-26T13:35:59.201Z info: Get image status: RUNNING
+2025-06-26T13:36:01.500Z info: Get image status: RUNNING
+2025-06-26T13:36:03.796Z info: Get image status: RUNNING
+2025-06-26T13:36:06.083Z info: Get image status: SUCCEEDED
+2025-06-26T13:36:06.084Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/ea/20250626/df08f059/8515275a-3d9b-4a99-8230-c3baaf36e445-1-1.png?Expires=1751031363&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=qgHdK8F2seNvePgbhRmFOuTsj0s%3D
+2025-06-26T13:36:08.317Z info: you image url is: /images/generated-image-1750944968316.png
+2025-06-26T14:16:25.023Z info: image description: 漂亮的雄鸡在河边
+2025-06-26T14:16:25.855Z info: Get image task_id: 18204fb1-37cc-4fbf-bf02-be5e9069baf1
+2025-06-26T14:16:26.137Z info: Get image status: RUNNING
+2025-06-26T14:16:28.860Z info: Get image status: RUNNING
+2025-06-26T14:16:31.137Z info: Get image status: RUNNING
+2025-06-26T14:16:33.420Z info: Get image status: RUNNING
+2025-06-26T14:16:35.709Z info: Get image status: RUNNING
+2025-06-26T14:16:37.987Z info: Get image status: RUNNING
+2025-06-26T14:16:40.260Z info: Get image status: SUCCEEDED
+2025-06-26T14:16:40.260Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/88/20250626/df08f059/e98e5d7e-a97e-4c3e-8f4a-4e0e219e883c-1-1.png?Expires=1751033799&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=MEBsAiPF1ng%2FBVwTyM258otOjaI%3D
+2025-06-26T14:16:43.236Z info: you image url is: /images/generated-image-1750947403235.png
+2025-06-27T02:07:25.960Z info: THE ANSWER IS ALL AROUND YOU
+2025-06-27T02:13:00.190Z info: image description: 晴朗夜晚的星空
+2025-06-27T02:13:01.020Z info: Get image task_id: c88bc852-e7de-4520-82f3-c732cca3472e
+2025-06-27T02:13:01.275Z info: Get image status: RUNNING
+2025-06-27T02:13:03.526Z info: Get image status: RUNNING
+2025-06-27T02:13:05.785Z info: Get image status: RUNNING
+2025-06-27T02:13:08.024Z info: Get image status: RUNNING
+2025-06-27T02:13:10.276Z info: Get image status: RUNNING
+2025-06-27T02:13:12.550Z info: Get image status: RUNNING
+2025-06-27T02:13:14.817Z info: Get image status: RUNNING
+2025-06-27T02:13:17.056Z info: Get image status: RUNNING
+2025-06-27T02:13:19.300Z info: Get image status: RUNNING
+2025-06-27T02:13:21.551Z info: Get image status: SUCCEEDED
+2025-06-27T02:13:21.551Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/8f/20250627/df08f059/c76df302-a084-446b-b89a-b858f0da0de0-1-1.png?Expires=1751076798&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=3nzYzX9dx7UJDqkEq%2Buh6ynqyW4%3D
+2025-06-27T02:13:23.544Z info: you image url is: /images/generated-image-1750990403543.png
+2025-07-01T03:00:50.890Z info: RECONSIDER YOUR APPROACH
+2025-07-01T03:01:17.354Z info: YOU ALREADY HAVE THE ANSWER IN YOUR MIND
+2025-07-01T07:20:36.486Z info: MAKE A REAL EFFORT
+2025-07-02T12:27:49.262Z info: LET IT BE
+2025-07-02T13:05:15.491Z info: image description: 美丽的大自然
+2025-07-02T13:05:16.507Z info: Get image task_id: 039e3f82-4ccc-47a3-80e3-2e09b27a9679
+2025-07-02T13:05:16.773Z info: Get image status: RUNNING
+2025-07-02T13:05:19.034Z info: Get image status: RUNNING
+2025-07-02T13:05:21.286Z info: Get image status: RUNNING
+2025-07-02T13:05:23.523Z info: Get image status: RUNNING
+2025-07-02T13:05:25.785Z info: Get image status: RUNNING
+2025-07-02T13:05:28.050Z info: Get image status: RUNNING
+2025-07-02T13:05:30.321Z info: Get image status: SUCCEEDED
+2025-07-02T13:05:30.322Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/4d/20250702/5ff4f6f9/34b60253-c851-4e79-b5a7-adf956d41097-1-1.png?Expires=1751547929&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=T3SWm66ZFCwap1Dh%2BSlEuvaya5s%3D
+2025-07-02T13:05:32.399Z info: you image url is: /images/generated-image-1751461532381.png
+2025-07-07T03:25:21.603Z info: image description: 超广角大自然景色
+2025-07-07T03:25:22.553Z info: Get image task_id: 70ebff71-c7d9-4be3-bc5e-f03e2e4880bd
+2025-07-07T03:25:22.829Z info: Get image status: RUNNING
+2025-07-07T03:25:25.120Z info: Get image status: RUNNING
+2025-07-07T03:25:27.386Z info: Get image status: RUNNING
+2025-07-07T03:25:29.677Z info: Get image status: RUNNING
+2025-07-07T03:25:31.971Z info: Get image status: RUNNING
+2025-07-07T03:25:34.253Z info: Get image status: RUNNING
+2025-07-07T03:25:36.556Z info: Get image status: RUNNING
+2025-07-07T03:25:39.835Z info: Get image status: SUCCEEDED
+2025-07-07T03:25:39.836Z info: you image url is: https://dashscope-result-sh.oss-cn-shanghai.aliyuncs.com/1d/db/20250707/5ff4f6f9/7dac1c6e-879f-4592-9ac8-61022eaa433f-1-1.png?Expires=1751945138&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=7tRRs%2Bi2fQ3BnEKeqevGmsX4STw%3D
+2025-07-07T03:25:41.998Z info: you image url is: /images/generated-image-1751858741992.png
+2025-07-14T16:41:34.829Z info: THAT MAY BE UNEXPECTED RESULTS
+2025-07-17T07:27:09.002Z info: YOU WILL REGRET IT
+2025-07-21T03:21:54.148Z info: THE ANSWER IS ALL AROUND YOU
+2025-07-23T12:17:23.455Z info: image description: 一个可爱的小朋友开着台灯在写作业
+2025-07-23T12:17:24.457Z info: Get image task_id: 25e16802-518c-4726-bf0d-13ac5d1eb55c
+2025-07-23T12:17:24.738Z info: Get image status: RUNNING
+2025-07-23T12:17:27.042Z info: Get image status: RUNNING
+2025-07-23T12:17:29.329Z info: Get image status: RUNNING
+2025-07-23T12:17:31.633Z info: Get image status: RUNNING
+2025-07-23T12:17:33.917Z info: Get image status: RUNNING
+2025-07-23T12:17:36.179Z info: Get image status: SUCCEEDED
+2025-07-23T12:17:36.179Z info: you image url is: https://dashscope-result-bj.oss-cn-beijing.aliyuncs.com/1d/48/20250723/5688031c/7ff54308-8246-4c0e-943f-c00220323093-1-1.png?Expires=1753359454&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=oAPERBMVIcn0GUDZ0QZOHnOj%2FzQ%3D
+2025-07-23T12:17:38.301Z info: you image url is: /images/generated-image-1753273058284.png
+2025-07-23T12:24:29.175Z info: A STRONG COMMITMENT WILL ACHIEVE GOOD RESULTS
+2025-08-02T09:25:43.300Z info: TAKE IT EASY
+2025-08-04T06:32:13.418Z info: image description: 一个可爱的卡通牛头像
+2025-08-04T06:32:14.437Z info: Get image task_id: d81ecdec-4619-4007-9496-ccf4f37bdead
+2025-08-04T06:32:14.716Z info: Get image status: RUNNING
+2025-08-04T06:32:16.972Z info: Get image status: RUNNING
+2025-08-04T06:32:19.234Z info: Get image status: RUNNING
+2025-08-04T06:32:21.508Z info: Get image status: RUNNING
+2025-08-04T06:32:23.774Z info: Get image status: RUNNING
+2025-08-04T06:32:26.046Z info: Get image status: SUCCEEDED
+2025-08-04T06:32:26.047Z info: you image url is: https://dashscope-result-bj.oss-cn-beijing.aliyuncs.com/1d/b4/20250804/5688031c/76dd277f-dac9-47a5-9a77-de04ec616d52-1-1.png?Expires=1754375543&OSSAccessKeyId=LTAI5tKPD3TMqf2Lna1fASuh&Signature=SrHJe5uGH7%2Bqv0z%2FsPhNq2yOc04%3D
+2025-08-04T06:32:27.537Z info: you image url is: /images/generated-image-1754289147515.png
+2025-08-18T13:59:06.029Z info: YOU HAVE THE FINAL SAY
+2025-08-18T13:59:15.468Z info: THAT MAY BE UNEXPECTED RESULTS
+2025-08-19T14:06:01.189Z info: MAKE A CHANGE
+2025-08-20T06:41:30.135Z info: MAKE A CHANGE
+2025-08-20T07:28:06.773Z info: IT IS SOMETHING YOU WON'T FORGET
+2025-08-20T07:34:06.081Z info: IT IS NOT SIGNIFICANT
