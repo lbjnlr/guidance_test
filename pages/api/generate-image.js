@@ -124,7 +124,7 @@ export default async function handler(req, res) {
       const imageUrlOnServer = { url } //`/images/${filename}`; // Next.js 的 public 目录可以直接访问
 	  //logger.info(`you image url is: ${imageUrlOnServer}`);
 	  // await new Promise((resolve) => setTimeout(resolve, 10000));
-	  const imageUrlOnServe1 = ${imageUrlOnServer.url}
+	  const imageUrlOnServe1 = {imageUrlOnServer.url}
 
 
       // res.status(200).json({ imageUrl });
