@@ -121,18 +121,19 @@ export default async function handler(req, res) {
       //fs.writeFileSync(filePath, imageBuffer);
 	  const url = await put(`images/${filename}`, imageBuffer, { access: 'public' });
       // 3. 返回保存后的图片 URL 给前端
-      const imageUrlOnServer = { url } //`/images/${filename}`; // Next.js 的 public 目录可以直接访问
+      const imageUrlOnServer_tmp = { url } //`/images/${filename}`; // Next.js 的 public 目录可以直接访问
 	  //logger.info(`you image url is: ${imageUrlOnServer}`);
 	  // await new Promise((resolve) => setTimeout(resolve, 10000));
-	  console.log("url is:", url)
-
+	  //console.log("url is:", url)
+	  const imageUrlOnServer = imageUrlOnServer_tmp.url.url
+	  const imageUrlOnServer_name = imageUrlOnServer_tmp.url.filename
       // res.status(200).json({ imageUrl });
       res.status(200).json({ imageUrlOnServer });
 
       // 将用户、链接入库
       const [noth1] = await pool.query(
           'INSERT INTO images(email, img_url) VALUES (?, ?)',
-          [email, imageUrlOnServer]
+          [email, imageUrlOnServer_name]
         );
 
     } catch (error) {
