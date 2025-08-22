@@ -4,6 +4,7 @@ import axios from 'axios';
 import fs from 'fs';
 import path from 'path';
 import pool from './db';
+import { put } from "@vercel/blob";
 
 export default async function handler(req, res) {
   if (req.method === 'POST') {
@@ -105,21 +106,22 @@ export default async function handler(req, res) {
 
 
 	  // 1. 图片保存目录（确保该目录存在）
-      const IMAGE_DIR = path.join(process.cwd(), 'public', 'images');
+      //const IMAGE_DIR = path.join(process.cwd(), 'public', 'images');
       // 如果目录不存在，则创建
-      if (!fs.existsSync(IMAGE_DIR)) {
-        fs.mkdirSync(IMAGE_DIR, { recursive: true });
-      }
+      //if (!fs.existsSync(IMAGE_DIR)) {
+      //  fs.mkdirSync(IMAGE_DIR, { recursive: true });
+      //}
       // 2. 下载图片并保存到服务器
       const imageResponse = await axios.get(imageUrl, { responseType: 'arraybuffer' });
       const imageBuffer = imageResponse.data;
       // 生成唯一文件名（避免冲突）
       const filename = `generated-image-${Date.now()}.png`;
-      const filePath = path.join(IMAGE_DIR, filename);
+      //const filePath = path.join(IMAGE_DIR, filename);
       // 写入文件
-      fs.writeFileSync(filePath, imageBuffer);
+      //fs.writeFileSync(filePath, imageBuffer);
+	  const { url } = await put(`images/${filename}`, imageBuffer, { access: 'public' });
       // 3. 返回保存后的图片 URL 给前端
-      const imageUrlOnServer = `/images/${filename}`; // Next.js 的 public 目录可以直接访问
+      const imageUrlOnServer = { url } //`/images/${filename}`; // Next.js 的 public 目录可以直接访问
 	  //logger.info(`you image url is: ${imageUrlOnServer}`);
 	  // await new Promise((resolve) => setTimeout(resolve, 10000));
 
