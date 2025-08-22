@@ -1,6 +1,6 @@
 // pages/api/generate-image.js
 import axios from 'axios';
-import logger from '../../logger';
+//import logger from '../../logger';
 import fs from 'fs';
 import path from 'path';
 import pool from './db';
@@ -10,7 +10,7 @@ export default async function handler(req, res) {
     try {
       const { description, email } = req.body;
       //console.log('image description:', description);
-	  logger.info(`image description: ${description}`);
+	  //logger.info(`image description: ${description}`);
 
       if (!description) {
         return res.status(400).json({ error: 'Description cannot be empty.' });  //描述不能为空
@@ -51,7 +51,7 @@ export default async function handler(req, res) {
 
       //console.log('=======================================');
       //console.log('Get image task_id:', task_Id);
-	  logger.info(`Get image task_id: ${task_Id}`);
+	  //logger.info(`Get image task_id: ${task_Id}`);
 
       // await new Promise((resolve) => setTimeout(resolve, 10000));
 
@@ -69,7 +69,7 @@ export default async function handler(req, res) {
         const image_status = response_url.data.output.task_status;
         //console.log('=======================================');
         //console.log('Get image status:', image_status);
-		logger.info(`Get image status: ${image_status}`);
+		//logger.info(`Get image status: ${image_status}`);
         if (image_status === "SUCCEEDED") {
            const imageUrl = response_url.data.output.results[0].url;
            return imageUrl;
@@ -101,7 +101,7 @@ export default async function handler(req, res) {
       // console.log('Get image url:', response_url.data.output.results[0].url);
       const imageUrl = img_url;
       //console.log('you image url is:', imageUrl);
-	  logger.info(`you image url is: ${imageUrl}`);
+	  //logger.info(`you image url is: ${imageUrl}`);
 
 
 	  // 1. 图片保存目录（确保该目录存在）
@@ -120,7 +120,7 @@ export default async function handler(req, res) {
       fs.writeFileSync(filePath, imageBuffer);
       // 3. 返回保存后的图片 URL 给前端
       const imageUrlOnServer = `/images/${filename}`; // Next.js 的 public 目录可以直接访问
-	  logger.info(`you image url is: ${imageUrlOnServer}`);
+	  //logger.info(`you image url is: ${imageUrlOnServer}`);
 	  // await new Promise((resolve) => setTimeout(resolve, 10000));
 
 
