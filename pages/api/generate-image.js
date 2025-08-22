@@ -126,14 +126,14 @@ export default async function handler(req, res) {
 	  // await new Promise((resolve) => setTimeout(resolve, 10000));
 	  //console.log("url is:", url)
 	  const imageUrlOnServer = imageUrlOnServer_tmp.url.url
-	  const imageUrlOnServer_name = imageUrlOnServer_tmp.url.pathname
+	  //const imageUrlOnServer_name = imageUrlOnServer_tmp.url.pathname
       // res.status(200).json({ imageUrl });
       res.status(200).json({ imageUrlOnServer });
 
       // 将用户、链接入库
       const [noth1] = await pool.query(
           'INSERT INTO images(email, img_url) VALUES (?, ?)',
-          [email, imageUrlOnServer_name]
+          [email, imageUrlOnServer]
         );
 
     } catch (error) {
