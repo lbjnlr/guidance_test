@@ -127,12 +127,12 @@ export default async function handler(req, res) {
 	  console.log("url is:", url)
 
       // res.status(200).json({ imageUrl });
-      res.status(200).json({ imageUrlOnServe });
+      res.status(200).json({ imageUrlOnServer });
 
       // 将用户、链接入库
       const [noth1] = await pool.query(
           'INSERT INTO images(email, img_url) VALUES (?, ?)',
-          [email, imageUrlOnServe]
+          [email, imageUrlOnServer]
         );
 
     } catch (error) {
