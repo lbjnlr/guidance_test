@@ -81,7 +81,8 @@ export default function ImageThumbnails() {
 
                 <Image
                   //src={image.img_url}
-				  src={`/api/image/${image.img_name}`}
+				  //src={`/api/image/${image.img_name}`}
+				  src={image.img_name}
                   alt={`缩略图 ${image.id}`}
                 //   fill
                 //   className="object-cover"

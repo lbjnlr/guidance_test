@@ -14,7 +14,8 @@ export default async function handler(req, res) {
     );
 
     const [rows] = await connection.query(
-      'SELECT id, img_url, replace(img_url, "/images/", "") as img_name FROM images WHERE email = ? LIMIT ? OFFSET ?',
+      //'SELECT id, img_url, replace(img_url, "/images/", "") as img_name FROM images WHERE email = ? LIMIT ? OFFSET ?',
+	  'SELECT id, img_url as img_name FROM images WHERE email = ? LIMIT ? OFFSET ?',
       [email, Number(limit), offset]
     );
 
