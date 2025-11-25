@@ -1,7 +1,9 @@
 // pages/api/guidance.js
-import mysql from 'mysql2/promise';
+//import mysql from 'mysql2/promise';
 //import logger from '../../logger';
+import pool from './db';
 
+/*
 const pool = mysql.createPool({
   host: process.env.DB_HOST,
   user: process.env.DB_USER,
@@ -12,6 +14,7 @@ const pool = mysql.createPool({
   waitForConnections: true,
   queueLimit: 0,
 });
+*/
 
 export default async function handler(req, res) {
   if (req.method === 'POST') {
