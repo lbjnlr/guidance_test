@@ -10,7 +10,10 @@ const pool = mysql.createPool({
   waitForConnections: true,
   queueLimit: 0,
   ssl: {
-      ca: Buffer.from(process.env.MYSQL_CA!, 'base64')
+    ca: process.env.MYSQL_CA_BASE64
+      ? Buffer.from(process.env.MYSQL_CA_BASE64, 'base64')
+      : undefined,
+    rejectUnauthorized: true,
     }
 });
 
