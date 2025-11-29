@@ -1,10 +1,12 @@
-// pages/my-images.js (优化后的纯 Tailwind CSS 版本)
+// pages/my-images.js (优化后的纯 Tailwind CSS Grid 版本)
 import { useState, useEffect, useRef, useCallback } from 'react';
 import Image from 'next/image';
 import { useSession } from 'next-auth/react';
-// 移除: import styles from "../styles/Showimages.module.css";
-import Head from 'next/head'; // 引入 Head 用于 SEO 优化
-import Navbar from '../components/Navbar'; // 假设您有 Navbar 组件
+import Head from 'next/head'; 
+//import Navbar from '../components/Navbar'; // 假设您有 Navbar 组件
+
+// 移除对 Showimages.module.css 的引用
+// import styles from "../styles/Showimages.module.css"; 
 
 export default function ImageThumbnails() {
   const { data: session } = useSession();
@@ -14,14 +16,12 @@ export default function ImageThumbnails() {
   const [hasMore, setHasMore] = useState(true);
 
   const observer = useRef();
-  // ... lastImageRef 和 useEffect 逻辑不变，保持无限滚动功能 ...
   const lastImageRef = useCallback((node) => {
     if (loading) return;
     if (observer.current) observer.current.disconnect();
 
     observer.current = new IntersectionObserver(entries => {
-      // 注意: 这里我将 isIntersectionRatio 改为 isIntersecting
-      // IntersectionObserver 标准属性是 isIntersecting
+      // 修复 IntersectionObserver 属性名
       if (entries[0].isIntersecting && hasMore) { 
         setPage(prevPage => prevPage + 1);
       }
@@ -40,8 +40,7 @@ export default function ImageThumbnails() {
         const response = await fetch(`/api/show-images?page=${page}&limit=20&email=${email}`);
         const data = await response.json();
 
-        // ⚠️ 关键步骤：确保 API 返回的数据 (data.images) 包含 width 和 height
-        // 否则 Masonry 布局和 next/image 优化将无法完美工作。
+        // 假设 API 返回的图片对象包含 width 和 height
         setImages(prev => [...prev, ...data.images]);
         setHasMore(page < data.totalPages);
       } catch (error) {
@@ -65,66 +64,62 @@ export default function ImageThumbnails() {
   return (
     <div className="min-h-screen bg-gray-50">
       <Head>
-        <title>我的图片库 - 瀑布流画廊</title>
-        <meta name="description" content="一个现代、响应式的瀑布流图片画廊，展示用户生成的图片。" />
-        {/* SEO: 确保添加 Open Graph 标签 */}
-        <meta property="og:title" content="我的图片库" />
-        <meta property="og:type" content="website" />
+        <title>我的图库 - 图片画廊</title>
+        <meta name="description" content="一个现代、响应式的图片画廊，展示用户生成的图片。" />
       </Head>
 
-      <Navbar /> {/* 假设您有 Navbar 组件 */}
+      <Navbar />
 
-      <main className="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
-        <h1 className="text-4xl font-extrabold text-gray-900 mb-4 text-center">
+      {/* 移除外部的 styles.container，使用 Tailwind 的 max-w-7xl mx-auto */}
+      <main className="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8"> 
+        <h1 className="text-4xl font-extrabold text-gray-900 mb-12 text-center">
           我的图片库
         </h1>
-        <p className="text-lg text-gray-600 mb-12 text-center max-w-2xl mx-auto">
-          这里是您所有生成和保存的图片合集，以现代瀑布流布局展示。
-        </p>
-
-        {/* 瀑布流画廊容器 (Masonry Layout) */}
+        
+        {/* 关键修复点: 使用标准的 Tailwind Grid，确保每行4张图在桌面端显示 */}
         <div 
           className="
-            columns-2 md:columns-3 lg:columns-4 xl:columns-5 
-            gap-6 space-y-6
+            grid 
+            grid-cols-2    /* 手机显示 2 列 */
+            md:grid-cols-3 /* 平板显示 3 列 */
+            lg:grid-cols-4 /* 桌面显示 4 列 */
+            xl:grid-cols-5 /* 2K/超宽屏显示 5 列 */
+            gap-6
           "
         >
           {images.map((image, index) => (
             <div
               key={image.id}
               ref={index === images.length - 1 ? lastImageRef : null}
-              // 关键：使卡片不被打断
               className="
-                break-inside-avoid-column 
-                bg-white rounded-xl shadow-lg 
-                overflow-hidden transition-all duration-300 hover:shadow-2xl hover:scale-[1.01]
-                p-2 border border-gray-100
+                bg-white rounded-xl shadow-lg overflow-hidden
+                transform transition-all duration-300 hover:shadow-2xl hover:scale-[1.05]
+                cursor-pointer
               "
             >
-              <a 
-                href={image.img_url} // 假设 img_url 是原图地址
+              <a
+                href={image.img_url}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block"
               >
-                <div className="w-full relative">
+                {/* 使用 aspect-ratio 确保图片容器始终有固定的纵横比，实现对齐 */}
+                <div className="relative aspect-square w-full"> 
                   <Image
-                    src={image.img_name} // 假设 img_name 是缩略图或 CDN 路径
+                    src={image.img_name}
                     alt={`图片 ${image.id}`}
-                    // 🚨 必须从 API 提供真实的 width/height
-                    width={image.width || 500} 
-                    height={image.height || 500}
-                    sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
-                    className="rounded-lg object-cover w-full h-auto"
+                    fill // 填充父容器
+                    className="object-cover transition-transform duration-300 group-hover:scale-105"
+                    sizes="(max-width: 640px) 50vw, (max-width: 768px) 33vw, (max-width: 1024px) 25vw, 20vw"
                     priority={index < 12}
+                    // 确保您的 next.config.js 配置了远程图片域名（如果图片是远程的）
                   />
                 </div>
-                
-                <div className="p-3">
+
+                <div className="p-4">
                   <p className="text-sm font-medium text-gray-700 truncate">
                     图片 #{index + 1}
                   </p>
-                  {/* 可以添加创建时间或其他信息 */}
                 </div>
               </a>
             </div>
@@ -141,15 +136,6 @@ export default function ImageThumbnails() {
           <p className="text-center mt-12 text-gray-500 text-lg border-t pt-8">
             没有更多图片了。
           </p>
-        )}
-
-        {images.length === 0 && !loading && (
-          <div className="text-center text-gray-500 mt-16 p-8 bg-white rounded-xl shadow max-w-lg mx-auto">
-            <p className="text-xl mb-4">您的图库是空的。</p>
-            <a href="/gen-image" className="text-indigo-600 hover:text-indigo-800 font-medium transition duration-150">
-              去生成一些新的图片吧！
-            </a>
-          </div>
         )}
       </main>
     </div>
