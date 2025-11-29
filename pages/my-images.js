@@ -3,7 +3,7 @@ import { useState, useEffect, useRef, useCallback } from 'react';
 import Image from 'next/image';
 import { useSession } from 'next-auth/react';
 import Head from 'next/head'; 
-//import Navbar from '../components/Navbar'; // 假设您有 Navbar 组件
+import Navbar from '../components/Navbar'; // 假设您有 Navbar 组件
 
 // 移除对 Showimages.module.css 的引用
 // import styles from "../styles/Showimages.module.css"; 
@@ -68,7 +68,7 @@ export default function ImageThumbnails() {
         <meta name="description" content="一个现代、响应式的图片画廊，展示用户生成的图片。" />
       </Head>
 
-     // <Navbar />
+      <Navbar />
 
       {/* 移除外部的 styles.container，使用 Tailwind 的 max-w-7xl mx-auto */}
       <main className="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8"> 
